@@ -285,11 +285,7 @@ Backspace, Delete, стрелки, Home/End работают: фильтр пр�
 
 ---
 
-## Ссылка на Git-репозиторий
 
-Репозиторий проекта: `https://github.com/<ваш-логин>/EventFilterDemo` (замените на реальный адрес после публикации).
-
-Рекомендуемая история коммитов:
 
 1. `init: каркас EventFilterDemo`
 2. `feat: DigitFilter с валидацией KeyPress`
